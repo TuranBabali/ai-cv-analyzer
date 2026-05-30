@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+core/
+manage.py
+analyzer/
+.DS_Store
+Thumbs.db
+.streamlit/
